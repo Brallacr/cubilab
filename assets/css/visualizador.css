@@ -1,0 +1,254 @@
+/*|--------------------------------------------------------------------------
+|| RESET Y BASE
+|--------------------------------------------------------------------------*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f1f5f9;
+  overflow: hidden;
+}
+
+/*|--------------------------------------------------------------------------
+|| LAYOUT PRINCIPAL
+|--------------------------------------------------------------------------*/
+
+.main-form {
+  display: grid;
+  grid-template-columns: 340px 1fr 340px;
+  height: 100vh;
+}
+
+.form-panel {
+  overflow-y: auto;
+  padding: 25px;
+}
+
+.form-panel-left,
+.form-panel-right {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+.form-panel-left {
+  border-right: 1px solid #e2e8f0;
+}
+
+.form-panel-right {
+  border-left: 1px solid #e2e8f0;
+}
+
+.form-panel-center {
+  position: relative;
+  overflow: hidden;
+  background: #f4f6fa;
+  padding: 0;
+}
+
+/*|--------------------------------------------------------------------------
+|| TÍTULOS DE SECCIÓN
+|--------------------------------------------------------------------------*/
+
+.section-title {
+  margin: 25px 0 15px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #2563eb;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+/*|--------------------------------------------------------------------------
+|| FORMULARIOS
+|--------------------------------------------------------------------------*/
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #475569;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+  padding: 11px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  outline: none;
+  transition: .2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #2563eb;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(37,99,235,.15);
+}
+
+/*|--------------------------------------------------------------------------
+|| CHECKBOX
+|--------------------------------------------------------------------------*/
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: auto;
+  padding: 0;
+}
+
+.checkbox-group label {
+  margin-bottom: 0;
+  font-size: 13px;
+}
+
+/*|--------------------------------------------------------------------------
+|| BOTONES
+|--------------------------------------------------------------------------*/
+
+.btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: #ef4444;
+  margin-top: 10px;
+}
+
+.btn-secondary:hover {
+  background: #dc2626;
+}
+
+/*|--------------------------------------------------------------------------
+|| ÁREA CENTRAL - VISUALIZADOR
+|--------------------------------------------------------------------------*/
+
+.viewer {
+  position: absolute;
+  inset: 0;
+}
+
+#renderArea {
+  width: 100%;
+  height: 100%;
+}
+
+/*|--------------------------------------------------------------------------
+|| RESULTADO FLOTANTE
+|--------------------------------------------------------------------------*/
+
+.resultado {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 380px;
+  max-height: 400px;
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,.15);
+  z-index: 10;
+  overflow-y: auto;
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.resultado strong {
+  color: #1e293b;
+}
+
+.json-preview {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  background: #f8fafc;
+  border-radius: 10px;
+}
+
+/*|--------------------------------------------------------------------------
+|| RESULTADO MEJORADO - SECCIONES
+|--------------------------------------------------------------------------*/
+
+.resultado-mejorado {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.resultado-seccion {
+  margin-bottom: 10px;
+}
+
+.resultado-seccion h5 {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 8px 0 4px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid #e2e8f0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.resultado-subseccion {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.resultado-subseccion h6 {
+  color: #475569;
+  font-size: 11px;
+  font-weight: 600;
+  margin: 4px 0 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.resultado-fila {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 2px 0;
+}
+
+.resultado-fila .etiqueta {
+  color: #64748b;
+}
+
+.resultado-fila .valor {
+  color: #1e293b;
+  font-weight: 500;
+}
